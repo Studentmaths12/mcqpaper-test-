@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; padding: 16px; }
+.container { max-width: 800px; margin: 0 auto; }
+.question { border-bottom: 1px solid #eee; padding: 12px 0; }
+.choices label { display: block; margin: 6px 0; }
+.topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.review { border: 1px solid #ddd; padding:8px; margin:8px 0; }
